@@ -1,10 +1,9 @@
 "use client";
 import React, { useState } from 'react';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
-import { Github, Linkedin,  Mail, ExternalLink, Download, Briefcase, GraduationCap, Code, User, FileText, Phone, Menu, X, Award, Trophy, Sun, Moon, ArrowLeft, ArrowRight, BookOpen, Sparkles, ChevronRight, Star, Zap, Heart, Brain, Rocket, Target, Database, Home, LayoutGrid } from 'lucide-react';
+import { Github, Linkedin,  Mail, ExternalLink, Briefcase, GraduationCap, Code, User, FileText, Menu, X, Award, Sun, Moon, Star, Zap, Heart, Brain, Rocket, Target, Database, Home, LayoutGrid } from 'lucide-react';
 import { useTheme } from './context/ThemeContext';
 
 const Portfolio = () => {
@@ -246,7 +245,7 @@ const Portfolio = () => {
               <div className="text-center relative">
                 <div className="relative z-10">
                   <h1 className="text-5xl md:text-7xl font-bold mb-8 leading-tight text-gray-900 dark:text-white">
-                    <span className="block">Hi, I'm</span>
+                    <span className="block">Hi, I&apos;m</span>
                     <span className="block bg-gradient-to-r from-blue-600 via-cyan-600 to-indigo-600 bg-clip-text text-transparent animate-gradient">
                       Kartika Kannojiya
                     </span>
@@ -297,7 +296,7 @@ const Portfolio = () => {
                   </div>
                   <div className="space-y-4 text-gray-700 dark:text-gray-300 leading-relaxed">
                     <p>
-                      I'm a <span className="font-semibold text-blue-600 dark:text-blue-400">Full Stack Developer</span> and <span className="font-semibold text-cyan-600 dark:text-cyan-400">AI/ML enthusiast</span> with strong experience building scalable backend systems using Python, FastAPI, Go, and gRPC. At <span className="font-semibold text-indigo-600 dark:text-indigo-400">LiaPlus AI</span>, I develop core services for a workflow engine that powers product teams, and previously contributed to geospatial ML tooling at <span className="font-semibold text-indigo-600 dark:text-indigo-400">IIRS, ISRO</span>, sharpening my research-driven engineering approach.
+                      I&apos;m a <span className="font-semibold text-blue-600 dark:text-blue-400">Full Stack Developer</span> and <span className="font-semibold text-cyan-600 dark:text-cyan-400">AI/ML enthusiast</span> with strong experience building scalable backend systems using Python, FastAPI, Go, and gRPC. At <span className="font-semibold text-indigo-600 dark:text-indigo-400">LiaPlus AI</span>, I develop core services for a workflow engine that powers product teams, and previously contributed to geospatial ML tooling at <span className="font-semibold text-indigo-600 dark:text-indigo-400">IIRS, ISRO</span>, sharpening my research-driven engineering approach.
                     </p>
                     <p>
                       I hold a B.Tech in Mathematics & Computing from MITS with a <span className="font-bold text-green-600 dark:text-green-400">8.61/10 CGPA</span>. Projects like StudyMate, Student Rank Predictor, and Resume Matcher showcase my drive to experiment, learn fast, and ship tools that meaningfully improve user workflows.
@@ -437,7 +436,7 @@ const Portfolio = () => {
                 </div>
                 <div className="space-y-8">
                   <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
-                    I'm always open to discussing new opportunities, interesting projects, or just having a chat about technology and development.
+                    I&apos;m always open to discussing new opportunities, interesting projects, or just having a chat about technology and development.
                   </p>
                   <div className="flex flex-wrap gap-4">
                     <a href="mailto:kartikakannojiya28@gmail.com" className="group flex items-center gap-3 px-6 py-4 bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-700 hover:to-cyan-700 text-white font-semibold rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105">
