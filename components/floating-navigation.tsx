@@ -40,6 +40,11 @@ export function Header() {
   const reduced = useReducedMotion();
   const { scrollYProgress } = useScroll();
   const { resolvedTheme, setTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+  const isDark = !mounted || resolvedTheme === "dark";
   const [active, setActive] = useState("home");
   const activeSection = pathname.startsWith("/apps") ? "apps"
     : pathname.startsWith("/projects") ? "projects" : active;
@@ -128,7 +133,7 @@ export function Header() {
     setContact(true);
   }
   function toggleTheme() {
-    const next = resolvedTheme === "dark" ? "light" : "dark";
+    const next = isDark ? "light" : "dark";
     const update = () => setTheme(next);
     const doc = document as Document & {
       startViewTransition?: (callback: () => void) => unknown;
@@ -152,19 +157,19 @@ export function Header() {
     <button
       className="float-action"
       aria-label={
-        resolvedTheme === "dark" ? "Switch to light theme" : "Switch to dark theme"
+        isDark ? "Switch to light theme" : "Switch to dark theme"
       }
       onClick={toggleTheme}
     >
       <AnimatePresence mode="wait" initial={false}>
         <motion.span
-          key={resolvedTheme}
+          key={isDark ? "dark" : "light"}
           initial={reduced ? { opacity: 0 } : { opacity: 0, rotate: -90 }}
           animate={{ opacity: 1, rotate: 0 }}
           exit={reduced ? { opacity: 0 } : { opacity: 0, rotate: 90 }}
           transition={{ duration: 0.16 }}
         >
-          {resolvedTheme === "dark" ? <Sun size={19} /> : <Moon size={19} />}
+          {isDark ? <Sun size={19} /> : <Moon size={19} />}
         </motion.span>
       </AnimatePresence>
     </button>

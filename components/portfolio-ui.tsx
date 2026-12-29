@@ -617,7 +617,7 @@ export function Closing() {
         </div>
       </section>
       <footer className="site-footer">
-        <span>Built by {profile.name} · Next.js · Tailwind CSS · Framer Motion · Vercel</span>
+        <span>Developed by {profile.name} · Next.js · Tailwind CSS · Framer Motion · Vercel</span>
       </footer>
     </>
   );
