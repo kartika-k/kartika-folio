@@ -119,8 +119,6 @@ export function ContactFormDrawer() {
         {[
           ["LinkedIn", profile.socials.linkedin],
           ["GitHub", profile.socials.github],
-          ["X", profile.socials.x],
-          ["LeetCode", profile.socials.leetcode],
           ["Resume", profile.resumeUrl],
         ].map(
           ([label, url]) =>
